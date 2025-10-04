@@ -1,0 +1,105 @@
+di java wajib buat main function
+
+Package (nama project java)
+
+	diatas main ada public class(nama kelas)
+
+	public static void 	main(string[] args {
+		system.out.println("string")
+	}
+
+
+
+Tipe data 
+byte
+short
+long
+int
+long
+tambahan ada float dan double yang merupakan tipe data decimal
+
+konversi :
+byte iniByte = 10
+short iniShort = iniByte
+
+tipedata karakter
+char e = E
+
+tipedata Boolean
+Boolean statememnt benar = true 
+Boolean statememnt salah = false 
+
+tipedata string
+secra langsung
+string name = akmal 
+atau
+string name ; 
+name = akmal
+
+var 
+dapat digunakan untuk langsung menuliskan tanpa mengasih tahu tipedata namun langsung disebutkan deklarasi 
+var name = akmal ;
+
+final
+final string gender = "male and female" ;
+tidak dapat dirubah
+gender = "fluid" ; 
+//akan error
+
+primitif & non primitif
+int = INteger
+kebanyakan cuma berbeda di bagian depan jadi kapital sedangakan perbedaan isi datanya adalah defaulgt menjadi nol
+
+untuk konversi bisa dengan 
+int iniint = 100;
+
+Integer iniObject =  iniint;
+//iniObject menjadi non primitive
+
+
+array: kumpulan data dengan tipe yang sama
+dimulai dari 0
+0-1-2-3-4-5
+string[] Hewan;
+Hewan = new String[5]
+Hewan[0] = kucing
+misal {kucing, ayam, beruang, ikan, ular}
+dapat dipanggil sesuai urutan dalam array
+
+operator 
++
+-
+*
+/
+% pembagian sisa
+
+int a = 10;
+int b = 5;
+ 
+sout 
+
+
+operasi Boolean //untuk 2 tipedata Boolean
+&& dan/and
+|| atau/or
+! kebalikan/not
+sesuai table kebenaran
+
+
+ekspresi semacam // int val = 100;
+statement kalimat lengkap // sysout ("val");
+blok macam paragraph yang dibatasi kurung {}
+
+
+if statement untuk keadaan true/false
+else jika ingin menulis false "jika keadaan tdk dipenuhi"
+else if jika ingin membuat percabangan di dalam percabangan
+
+
+switch macam if else
+
+
+
+yield
+
+ 

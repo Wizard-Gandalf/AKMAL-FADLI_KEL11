@@ -1,0 +1,5 @@
+oop
+
+object itu semua tipe data bukan prmitif
+
+class adalah cetakan/blueprint dari object berisi deklarasi 

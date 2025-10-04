@@ -1,0 +1,20 @@
+1. Membuat struktur dasar
+main + Ctrl + Space 	→ otomatis menghasilkan public static void main(String[] args).
+sysout + Ctrl + Space 	→ otomatis menghasilkan System.out.println();.
+for + Ctrl + Space 	→ menghasilkan template perulangan for.
+foreach + Ctrl + Space 	→ menghasilkan enhanced for-loop.
+try + Ctrl + Space 	→ menghasilkan blok try-catch.
+
+2. Navigasi dan bantuan kode
+Ctrl + Shift + O 	→ Organize imports (otomatis menambahkan atau menghapus import).
+Ctrl + 1 		→ Quick fix (misalnya menambahkan import, membuat method baru, dll).
+Ctrl + Space 		→ Content assist (autocomplete kode).
+Ctrl + Shift + F 	→ Format kode agar rapi.
+Alt + Shift + R 	→ Rename variabel, class, method secara otomatis.
+
+3. Shortcut umum yang berguna
+Ctrl + D 		→ Hapus satu baris kode.
+Ctrl + Alt + Down 	→ Duplikasi baris kode ke bawah.
+Ctrl + / 		→ Menambahkan atau menghapus komentar //.
+Ctrl + Shift + / 	→ Menambahkan komentar blok /* ... */.
+Ctrl + Shift + \ 	→ Menghapus komentar blok.

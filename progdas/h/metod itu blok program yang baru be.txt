@@ -1,0 +1,26 @@
+metod itu blok program yang baru berjalan Ketika dipanggil
+
+contoh macam print 
+
+untuk membuat pakai void(){   }
+
+sama saja dengan function
+
+method parameter/argument yang berada di dalam kurung 
+dapat berisi lebih dari satu dan dipisah dngan koma
+
+method return value
+intinya mengembalikan nilai, caranya dengan mengganti void ke tipedata yang dibutuhkan, dan dalam satu method hanya terdiri dari satu tipedata
+
+method variable argument
+untuk  mengirim var data tanpa jumlah yang tentu
+
+
+recursive method, kemampuan untuk memanggil method itu sendiri
+bisa terjadi stack overflow
+
+
+
+
+scope
+variable hanya bisa diakses dari dalam blok

@@ -1,0 +1,14 @@
+inheritance= pewarisan, dimana 1=n
+
+satu parent boleh memiliki banyak child (class
+child memeiliki func dan method dsari parent, gunakan kata kunci "extend"
+
+method overriding= delkarasi method ulang di child yang sudah ada di parent
+
+super keyword = untk mengakses method dan field class child pakai "super"
+ 
+super constructor
+super juga dapat untuk mengkases konstruktor, harus mengakses didalam child constructor 
+
+Object class adl parent/root dari semua class
+
